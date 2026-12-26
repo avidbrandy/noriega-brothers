@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Noriega Brothers">
+  <rect width="64" height="64" rx="14" fill="#0b1724"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#f4a623" stroke-width="2.5"/>
+  <path d="M8 49h48" stroke="#f4a623" stroke-width="3" stroke-linecap="round"/>
+  <path d="M14 42V20l18 22V20" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -1)"/>
+  <path d="M40 41V19h7.5a5 5 0 0 1 0 10H40m7.5 0a5.5 5.5 0 0 1 0 11H40" fill="none" stroke="#f4a623" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(-1 0) scale(1 .98) translate(0 .5)"/>
+</svg>
